@@ -832,7 +832,7 @@
             }
             const input = document.getElementById('login-password-input');
             const email = document.getElementById('login-email-input').value.trim();
-            auth.setPersistence(firebase.auth.Auth.Persistence.SESSION)
+            auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)
                 .then(() => auth.signInWithEmailAndPassword(email, input.value))
                 .then(() => { input.value = ''; try { localStorage.setItem('pos_email', email); } catch (e) {} showToast('مرحباً بك في النظام'); })
                 .catch(err => {
@@ -1755,6 +1755,7 @@
 
         // --- BOOTSTRAP ---
         window.addEventListener('DOMContentLoaded', () => {
+            if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
             updateBrandUI();
             try { document.getElementById('login-email-input').value = localStorage.getItem('pos_email') || ''; } catch (e) {}
             if (!isConfigured || typeof firebase === 'undefined') {

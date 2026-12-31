@@ -1,0 +1,29 @@
+01:04:39.237 INFO  GCLog - PowerKitManager: initPowerKitCompat init ,powerKitTag=22a95319-e4b8-4df6-9657-ca26197599ff
+01:04:39.355 INFO  GCLog - START_UP_PROCESS: GameCenterBizApplication onAppInit preLoadMainPageData() will execute!
+01:04:40.162 INFO  GCLog - WifiStateChangeReceiver: WifiStateChangeReceiver:onReceive：false
+01:04:40.163 INFO  GCLog - WifiStateChangeReceiver: WifiStateChangeReceiver:action：android.net.wifi.WIFI_STATE_CHANGED
+01:04:40.165 INFO  GCLog - WifiStateChangeReceiver: WifiStateChangeReceiver: report
+01:04:40.191 INFO  GCLog - WifiStateChangeReceiver: WifiStateChangeReceiver:onReceive：false
+01:04:40.193 INFO  GCLog - WifiStateChangeReceiver: WifiStateChangeReceiver:action：android.net.wifi.WIFI_STATE_CHANGED
+01:04:40.194 INFO  GCLog - WifiStateChangeReceiver: WifiStateChangeReceiver: report
+10:29:48.261 INFO  GCLog - PowerKitManager: initPowerKitCompat init ,powerKitTag=bfb7848b-5793-4320-b9eb-9cacd815805d
+10:29:49.247 INFO  GCLog - XDownload: continueAll start
+10:29:49.315 INFO  GCLog - XDownload: continueAll end
+10:46:23.030 INFO  GCLog - PowerKitManager: initPowerKitCompat init ,powerKitTag=674f2f12-732d-48d9-9deb-212ee9ed843b
+10:46:23.085 INFO  GCLog - START_UP_PROCESS: GameCenterBizApplication onAppInit preLoadMainPageData() will execute!
+10:46:24.630 INFO  GCLog - XDownload: continueAll start
+10:46:24.635 INFO  GCLog - XDownload: continueAll end
+10:46:28.662 INFO  GCLog - PowerConnectedReceiver: onReceive p1 is: android.intent.action.ACTION_POWER_CONNECTED
+11:16:19.656 INFO  GCLog - PowerKitManager: initPowerKitCompat init ,powerKitTag=5ae3e15a-2c23-4598-acd7-619a50d00f62
+11:16:19.825 INFO  GCLog - PowerConnectedReceiver: onReceive p1 is: android.intent.action.ACTION_POWER_CONNECTED
+11:16:20.074 INFO  GCLog - START_UP_PROCESS: GameCenterBizApplication onAppInit preLoadMainPageData() will execute!
+11:16:20.803 INFO  GCLog - XDownload: continueAll start
+11:16:20.832 INFO  GCLog - XDownload: continueAll end
+11:16:57.343 INFO  GCLog - PowerConnectedReceiver: onReceive p1 is: android.intent.action.ACTION_POWER_CONNECTED
+11:17:04.209 INFO  GCLog - PowerConnectedReceiver: onReceive p1 is: android.intent.action.ACTION_POWER_CONNECTED
+11:17:27.046 INFO  GCLog - PowerConnectedReceiver: onReceive p1 is: android.intent.action.ACTION_POWER_CONNECTED
+11:17:29.558 INFO  GCLog - PowerConnectedReceiver: onReceive p1 is: android.intent.action.ACTION_POWER_CONNECTED
+11:19:41.670 INFO  GCLog - PowerKitManager: initPowerKitCompat init ,powerKitTag=5993e4f9-d0d1-4f6e-abf2-ff97118ca19b
+11:19:41.669 INFO  GCLog - XDownload: continueAll start
+11:19:41.690 INFO  GCLog - XDownload: continueAll end
+11:19:41.801 INFO  GCLog - START_UP_PROCESS: GameCenterBizApplication onAppInit preLoadMainPageData() will execute!
